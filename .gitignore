@@ -1,0 +1,6 @@
+.env
+.streamlit/secrets.toml
+venv/
+models/
+qdrant_storage/
+__pycache__/
