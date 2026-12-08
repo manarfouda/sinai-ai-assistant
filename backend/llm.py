@@ -84,6 +84,7 @@ Rules:
 7. If the answer is not supported by the context, clearly say that the information is not available in the regulation.
 8. Do not add recommendations or external information.
 9. Answer only what the student asked.
+10. In course tables with columns L, P/T, Total: the credit hours of a course are the third number (Total), not the first. Keep course titles in English.
 Regulation Context:
 {context}
 
