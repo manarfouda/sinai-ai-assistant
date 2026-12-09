@@ -277,6 +277,15 @@ CSS = """
 
 [data-testid="stHeader"] { background: transparent; }
 
+/* Hide the Fork / GitHub / menu buttons Streamlit adds to the top bar */
+[data-testid="stToolbarActions"],
+[data-testid="stAppDeployButton"],
+[data-testid="stMainMenu"],
+.stAppDeployButton,
+.stDeployButton {
+    display: none !important;
+}
+
 /* Streamlit's own toolbar stays readable even when the OS is in dark mode */
 [data-testid="stToolbar"],
 [data-testid="stToolbar"] * {
